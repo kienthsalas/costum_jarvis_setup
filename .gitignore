@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+logs/
+
+# Secrets: API keys live only in .env (never commit it)
+.env
+.env.*
+!.env.example
+*.key
+*.pem
